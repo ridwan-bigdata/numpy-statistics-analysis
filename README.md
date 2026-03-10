@@ -24,3 +24,6 @@ These results highlight that **CrunchieMunchies is significantly lower in calori
 - Python
 - NumPy
 - Jupyter Notebook
+
+## Project Status
+Statistical analysis completed using NumPy.
